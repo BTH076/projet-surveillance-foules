@@ -1,0 +1,27 @@
+[
+  {
+    "scope": "global",
+    "group_id": null,
+    "label": "regroupement",
+    "start": 4.4,
+    "end": 12.0,
+    "evidence": {
+      "count": 8,
+      "mean_speed": 0.004593253968253967,
+      "mean_acceleration": 3.628604612938336e-16,
+      "alignment": 1.0644372186108977e-15,
+      "dispersion": 0.14149999999999996,
+      "pair_distance": 0.20324815375308786,
+      "concentration": 66.20123914849259,
+      "center_x": 0.5,
+      "center_y": 0.57,
+      "direction_radians": null,
+      "cohort_count": 8,
+      "cohort_fraction": 1.0,
+      "distance_change": -0.19830028328611898,
+      "radial_speed": -0.008750000000000008,
+      "window_span": 4.0,
+      "abrupt_fraction": 0.0
+    }
+  }
+]

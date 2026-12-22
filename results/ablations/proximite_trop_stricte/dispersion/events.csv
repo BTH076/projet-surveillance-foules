@@ -1,0 +1,2 @@
+scope,group_id,label,start,end,evidence
+global,,dispersion,4.4,12.0,"{'count': 8, 'mean_speed': 0.004593253968253957, 'mean_acceleration': 2.9546910683549903e-16, 'alignment': 5.383545647445735e-16, 'dispersion': 0.11349999999999998, 'pair_distance': 0.16302943781608106, 'concentration': 320.86312012747567, 'center_x': 0.5, 'center_y': 0.57, 'direction_radians': None, 'cohort_count': 8, 'cohort_fraction': 1.0, 'distance_change': 0.44585987261146487, 'radial_speed': 0.008749999999999994, 'window_span': 4.0, 'abrupt_fraction': 0.0}"

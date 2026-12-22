@@ -1,0 +1,9 @@
+.venv/
+.agents/
+.claude/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+runs/
+models/*.pt
+!models/.gitkeep

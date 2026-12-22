@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-10T21:35:51.806705+00:00",
+  "source_name": "normal.mp4",
+  "source_sha256": "ab72e063bb5c9ed4aee423ac5dfa14d421962bea45229f6c50d1adc7491bb664",
+  "mode": "oracle_synthetique",
+  "model": "yolov8n.pt",
+  "model_sha256": null,
+  "config": {
+    "model": "yolov8n.pt",
+    "confidence": 0.35,
+    "iou": 0.5,
+    "device": "cpu",
+    "image_size": 640,
+    "max_width": 960,
+    "analysis_fps": 5.0,
+    "window_seconds": 4.0,
+    "persistence_seconds": 0.6,
+    "track_gap_seconds": 1.0,
+    "group_gap_seconds": 1.0,
+    "group_eps": 0.02,
+    "group_min_samples": 2,
+    "motion_weight": 0.0,
+    "min_people": 3,
+    "min_cohort_fraction": 0.6,
+    "distance_change_threshold": 0.12,
+    "radial_speed_threshold": 0.004,
+    "congestion_density": 600.0,
+    "congestion_speed": 0.025,
+    "congestion_min_people": 4,
+    "coherent_alignment": 0.85,
+    "coherent_speed": 0.01,
+    "abrupt_acceleration": 0.08,
+    "abrupt_fraction": 0.6,
+    "draw_trajectories": true,
+    "enable_optional_behaviors": true
+  },
+  "source_fps": 10.0,
+  "analysis_fps": 5.0,
+  "duration_seconds": 12.0,
+  "sampled_frames": 60,
+  "decoded_frames": 120,
+  "max_count": 8,
+  "unique_tracks": 8,
+  "events_count": 0,
+  "label_distribution": {
+    "indetermine": 22,
+    "normal": 38
+  },
+  "elapsed_seconds": 0.37079187800009095,
+  "processed_fps": 161.81584214739806,
+  "video_codec": "h264",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "opencv-python-headless": "4.11.0.86",
+      "ultralytics": "8.4.209",
+      "torch": "2.15.0+cpu",
+      "streamlit": "1.67.0"
+    }
+  },
+  "warnings": [
+    "Positions et identifiants injectés : ces résultats n'évaluent pas YOLO/ByteTrack."
+  ],
+  "events": []
+}

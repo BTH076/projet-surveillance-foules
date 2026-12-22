@@ -1,0 +1,14 @@
+{
+  "frames": 1,
+  "iou_threshold": 0.5,
+  "tp": 3,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "recall": 0.75,
+  "count_mae": 1.0,
+  "id_switches": 0,
+  "id_comparisons": 0,
+  "group_ari_mean": null,
+  "limits": "Stabilité des ID simplifiée, pas IDF1/MOTA. mAP non calculée. ARI sur détections appariées uniquement."
+}

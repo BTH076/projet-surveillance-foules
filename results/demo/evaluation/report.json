@@ -1,0 +1,174 @@
+{
+  "protocol": "Classification aux instants annotés, après stabilisation ; échantillons temporels corrélés.",
+  "annotation_file": "annotations.csv",
+  "levels": {
+    "global": {
+      "n": 210,
+      "accuracy": 1.0,
+      "labels": [
+        "congestion",
+        "dispersion",
+        "indetermine",
+        "normal",
+        "regroupement"
+      ],
+      "report": {
+        "congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "dispersion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "indetermine": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "regroupement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 210.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 210.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          70,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          35
+        ]
+      ]
+    },
+    "local": {
+      "n": 210,
+      "accuracy": 1.0,
+      "labels": [
+        "congestion",
+        "dispersion",
+        "normal",
+        "regroupement"
+      ],
+      "report": {
+        "congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "dispersion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 35.0
+        },
+        "regroupement": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 210.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 210.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          70,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          70
+        ]
+      ]
+    }
+  }
+}

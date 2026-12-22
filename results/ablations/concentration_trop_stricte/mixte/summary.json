@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-10T21:35:59.284124+00:00",
+  "source_name": "mixte.mp4",
+  "source_sha256": "7311df1180876034c9279efc9393dfefd8bc43dd4f9409d38c60457c8f860ea8",
+  "mode": "oracle_synthetique",
+  "model": "yolov8n.pt",
+  "model_sha256": null,
+  "config": {
+    "model": "yolov8n.pt",
+    "confidence": 0.35,
+    "iou": 0.5,
+    "device": "cpu",
+    "image_size": 640,
+    "max_width": 960,
+    "analysis_fps": 5.0,
+    "window_seconds": 4.0,
+    "persistence_seconds": 0.6,
+    "track_gap_seconds": 1.0,
+    "group_gap_seconds": 1.0,
+    "group_eps": 0.14,
+    "group_min_samples": 2,
+    "motion_weight": 0.0,
+    "min_people": 3,
+    "min_cohort_fraction": 0.6,
+    "distance_change_threshold": 0.12,
+    "radial_speed_threshold": 0.004,
+    "congestion_density": 1000,
+    "congestion_speed": 0.025,
+    "congestion_min_people": 4,
+    "coherent_alignment": 0.85,
+    "coherent_speed": 0.01,
+    "abrupt_acceleration": 0.08,
+    "abrupt_fraction": 0.6,
+    "draw_trajectories": true,
+    "enable_optional_behaviors": true
+  },
+  "source_fps": 10.0,
+  "analysis_fps": 5.0,
+  "duration_seconds": 12.0,
+  "sampled_frames": 60,
+  "decoded_frames": 120,
+  "max_count": 10,
+  "unique_tracks": 10,
+  "events_count": 2,
+  "label_distribution": {
+    "indetermine": 22,
+    "normal": 38
+  },
+  "elapsed_seconds": 0.6883393530000603,
+  "processed_fps": 87.16630792427574,
+  "video_codec": "h264",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "opencv-python-headless": "4.11.0.86",
+      "ultralytics": "8.4.209",
+      "torch": "2.15.0+cpu",
+      "streamlit": "1.67.0"
+    }
+  },
+  "warnings": [
+    "Positions et identifiants injectés : ces résultats n'évaluent pas YOLO/ByteTrack."
+  ],
+  "events": [
+    {
+      "scope": "local",
+      "group_id": 1,
+      "label": "regroupement",
+      "start": 4.4,
+      "end": 12.0,
+      "evidence": {
+        "count": 5,
+        "mean_speed": 0.0028434429327286385,
+        "mean_acceleration": 5.703608051376271e-16,
+        "alignment": 6.1614554963742665e-15,
+        "dispersion": 0.08616666666666667,
+        "pair_distance": 0.13259686572663384,
+        "concentration": 128.9347154991547,
+        "center_x": 0.25,
+        "center_y": 0.57,
+        "direction_radians": null,
+        "cohort_count": 5,
+        "cohort_fraction": 1.0,
+        "distance_change": -0.20092735703245773,
+        "radial_speed": -0.005416666666666674,
+        "window_span": 4.0,
+        "abrupt_fraction": 0.0
+      }
+    },
+    {
+      "scope": "local",
+      "group_id": 2,
+      "label": "dispersion",
+      "start": 4.4,
+      "end": 12.0,
+      "evidence": {
+        "count": 5,
+        "mean_speed": 0.002843442932728648,
+        "mean_acceleration": 6.807651853300187e-16,
+        "alignment": 1.0260296308852348e-14,
+        "dispersion": 0.06883333333333333,
+        "pair_distance": 0.1059236084044483,
+        "concentration": 485.6621974484647,
+        "center_x": 0.75,
+        "center_y": 0.5700000000000001,
+        "direction_radians": null,
+        "cohort_count": 5,
+        "cohort_fraction": 1.0,
+        "distance_change": 0.45936395759717347,
+        "radial_speed": 0.005416666666666669,
+        "window_span": 4.0,
+        "abrupt_fraction": 0.0
+      }
+    }
+  ]
+}

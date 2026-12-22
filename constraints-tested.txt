@@ -1,0 +1,14 @@
+# Versions de validation Python 3.12. Installer torch CPU séparément.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+opencv-python==4.11.0.86
+streamlit==1.67.0
+plotly==6.9.0
+matplotlib==3.10.8
+ultralytics==8.4.209
+lap==0.5.14
+pytest==9.2.0
+reportlab==4.4.9
+python-pptx==1.0.2

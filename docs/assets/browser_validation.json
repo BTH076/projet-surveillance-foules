@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Chargement du tableau de bord sans exception",
+    "Deux comportements locaux simultanés",
+    "Création et téléchargement d’une annotation temporelle",
+    "Téléchargement effectif du ZIP des résultats",
+    "Relance du pipeline synthétique depuis le navigateur",
+    "Import vidéo et exécution YOLO/ByteTrack depuis le navigateur",
+    "Rendu à largeur mobile"
+  ],
+  "browser_errors": [],
+  "status": "passed"
+}

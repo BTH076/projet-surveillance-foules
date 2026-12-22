@@ -1,0 +1,2 @@
+# Installer PyTorch adapté à votre machine avant ce fichier (voir README).
+-e .[vision]

@@ -1,0 +1,50 @@
+[
+  {
+    "source_video": "regroupement",
+    "video": "regroupement.mp4",
+    "oracle": "regroupement.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  },
+  {
+    "source_video": "dispersion",
+    "video": "dispersion.mp4",
+    "oracle": "dispersion.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  },
+  {
+    "source_video": "congestion",
+    "video": "congestion.mp4",
+    "oracle": "congestion.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  },
+  {
+    "source_video": "normal",
+    "video": "normal.mp4",
+    "oracle": "normal.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  },
+  {
+    "source_video": "mixte",
+    "video": "mixte.mp4",
+    "oracle": "mixte.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  },
+  {
+    "source_video": "vide",
+    "video": "vide.mp4",
+    "oracle": "vide.tracks.json",
+    "synthetic": true,
+    "seconds": 12.0,
+    "fps": 10
+  }
+]

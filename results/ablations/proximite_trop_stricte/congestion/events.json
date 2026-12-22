@@ -1,0 +1,52 @@
+[
+  {
+    "scope": "global",
+    "group_id": null,
+    "label": "congestion",
+    "start": 4.4,
+    "end": 12.0,
+    "evidence": {
+      "count": 8,
+      "mean_speed": 0.0,
+      "mean_acceleration": 0.0,
+      "alignment": 0.0,
+      "dispersion": 0.018000000000000016,
+      "pair_distance": 0.02585488881664724,
+      "concentration": 800.0,
+      "center_x": 0.5,
+      "center_y": 0.57,
+      "direction_radians": null,
+      "cohort_count": 8,
+      "cohort_fraction": 1.0,
+      "distance_change": 0.0,
+      "radial_speed": 0.0,
+      "window_span": 4.0,
+      "abrupt_fraction": 0.0
+    }
+  },
+  {
+    "scope": "local",
+    "group_id": 1,
+    "label": "congestion",
+    "start": 4.4,
+    "end": 12.0,
+    "evidence": {
+      "count": 8,
+      "mean_speed": 0.0,
+      "mean_acceleration": 0.0,
+      "alignment": 0.0,
+      "dispersion": 0.018000000000000016,
+      "pair_distance": 0.02585488881664724,
+      "concentration": 800.0,
+      "center_x": 0.5,
+      "center_y": 0.57,
+      "direction_radians": null,
+      "cohort_count": 8,
+      "cohort_fraction": 1.0,
+      "distance_change": 0.0,
+      "radial_speed": 0.0,
+      "window_span": 4.0,
+      "abrupt_fraction": 0.0
+    }
+  }
+]
